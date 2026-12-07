@@ -96,3 +96,10 @@
     color: #475569;
     font-size: 15px;
 }
+.card {
+    width: 340px;
+    height: 220px;
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
+    padding: 20px;
+}
