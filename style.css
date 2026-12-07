@@ -87,6 +87,11 @@
     padding: 25px;
     width: 1100px;
 }
+#organizacao {
+    display: flex;
+    padding: 20px;
+
+}
 #titulo-pro {
     color: #102A43;
     font-size: 30px;
@@ -120,3 +125,4 @@
 .texto5 {
   font-size: 13px;
 }
+
