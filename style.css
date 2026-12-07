@@ -97,9 +97,26 @@
     font-size: 15px;
 }
 .card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
     width: 340px;
     height: 220px;
     border: 1px solid #DCE3EA;
     border-radius: 10px;
     padding: 20px;
+}
+.horario {
+    color: #D97706;
+}
+.titulo-card {
+    color: #102A43;
+    font-size: 18px;
+}
+.texto-card {
+    color: #475569;
+    font-size: 14px;
+}
+.texto5 {
+  font-size: 13px;
 }
