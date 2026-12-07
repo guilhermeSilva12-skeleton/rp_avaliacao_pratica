@@ -20,11 +20,15 @@
 #nav-itens {
     display: flex;
     gap: 24px;
-    color: white;
-    font-size: 14px;
     text-decoration: none;
     list-style: none;
 }
-#nav-item :hover {
+#nav-itens a{
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+
+}
+#nav-itens a:hover {
     color: #F5A623;
 }
