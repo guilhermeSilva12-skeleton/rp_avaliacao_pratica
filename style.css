@@ -181,5 +181,12 @@
     font-size: 15px;
 }
 .card3-img {
-    height: 220px;
+    width: 100%;
+    height:220px;
+    border-radius: 10px;
+}
+#localizacao {
+    font-size: 30px;
+    color:  #102A43;
+    font-weight: bold;
 }
