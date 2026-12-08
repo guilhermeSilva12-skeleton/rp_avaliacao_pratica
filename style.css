@@ -232,3 +232,12 @@ input {
 #botao2:hover {
     background-color: #915e0e;
 }
+#rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 0px 125px;
+    background-color: #102A43;
+    padding: 30px;
+    width: 1100px;
+}
